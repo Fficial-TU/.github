@@ -120,7 +120,7 @@ Three.js 기반 3D 캐릭터가 가슴 앞에서 수화 동작을 시연합니�
 | 핵심 인프라 | :white_check_mark: | React + Vite + CI/CD + Python AI 서버 |
 | 실시간 인식 워크플로 | :white_check_mark: | MediaPipe + WebSocket + CNN-LSTM 추론 |
 | 통계/검증/모델운영 | :white_check_mark: | 인식 통계, 검증 모드, 모델 관리 센터 |
-| 3D VRM 아바타 시스템 | :white_check_mark: | VRM 로딩, 포즈 적용, 멀티 캐릭터 |
+| 3D VRM 아바타 시스템 | :hourglass:  | VRM 로딩, 포즈 적용, 멀티 캐릭터 |
 | VRM 본 축 안정화 | :white_check_mark: | Euler ZXY 순서, twist constraint 대응 |
 | 화면 연결 및 통합 | :construction: | 번역기, 스튜디오, 아바타 생성 연결 |
 | 포즈 애니메이션 | :hourglass: | 포즈 간 보간, 자연스러운 전환 |
